@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lost Items</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/common.js" defer></script>
+    <script src="js/items.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Lost and Found</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="lost-items.html">Lost Items</a>
+            <a href="found-items.html">Found Items</a>
+            <a href="report.html">Report an Item</a>
+            <a href="login.html" id="accountLink">Login</a>
+            <a href="dashboard.html" id="dashboardLink">My Dashboard</a>
+            <a href="admin.html" id="adminLink">Admin</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <h2>Lost Items</h2>
+
+        <p>Browse items reported missing on campus.</p>
+
+        <form id="itemSearch">
+
+            <label for="searchText">Search by Keyword</label>
+            <input type="text" id="searchText" placeholder="Search lost items">
+
+            <label for="searchCategory">Category</label>
+            <select id="searchCategory">
+                <option value="">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Books">Books</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="searchLocation">Location</label>
+            <input type="text" id="searchLocation" placeholder="Enter campus location">
+
+            <label for="searchSort">Sort by Date</label>
+            <select id="searchSort">
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+            </select>
+
+            <button type="submit">Search</button>
+
+        </form>
+
+        <div id="itemsMessage" class="message"></div>
+
+        <div id="itemsList" class="item-list">
+            Loading items...
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Campus Lost and Found Portal</p>
+    </footer>
+
+</body>
+
+</html>

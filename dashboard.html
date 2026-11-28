@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/common.js" defer></script>
+    <script src="js/dashboard.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Lost and Found</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="lost-items.html">Lost Items</a>
+            <a href="found-items.html">Found Items</a>
+            <a href="report.html">Report an Item</a>
+            <a href="#" id="logoutButton">Logout</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <h2>My Dashboard</h2>
+
+        <p>View and manage your reports and claims.</p>
+
+        <section class="panel">
+
+            <h3>My Reported Items</h3>
+
+            <div id="dashboardListings">
+                Loading your reports...
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h3>My Claims</h3>
+
+            <div id="dashboardClaims">
+                Loading your claims...
+            </div>
+
+        </section>
+
+        <a class="main-link" href="report.html">Report a New Item</a>
+
+    </main>
+
+    <footer>
+        <p>Campus Lost and Found Portal</p>
+    </footer>
+
+</body>
+
+</html>

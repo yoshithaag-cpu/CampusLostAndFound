@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Lost and Found</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/common.js" defer></script>
+    <script src="js/home.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+
+            <h1>Campus Lost and Found</h1>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="lost-items.html">Lost Items</a>
+                <a href="found-items.html">Found Items</a>
+                <a href="report.html">Report an Item</a>
+                <a href="login.html" id="accountLink">Login</a>
+                <a href="dashboard.html" id="dashboardLink">My Dashboard</a>
+                <a href="admin.html" id="adminLink">Admin</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+
+            <p class="welcome-label">SAI UNIVERSITY | CAMPUS SERVICES</p>
+
+            <h2>Campus Lost and Found Portal</h2>
+
+            <p>
+                Lost something on campus or found an item?
+                Report it here and help reunite belongings with their owners.
+            </p>
+
+            <a class="main-link" href="report.html">Report an Item</a>
+
+        </section>
+
+        <section class="content-section">
+
+            <h2>Search for an Item</h2>
+
+            <p class="section-description">
+                Search reported items using keywords and categories.
+            </p>
+
+            <form id="homeSearch" class="home-search-form">
+
+                <div class="form-group">
+                    <label for="searchText">Search by Keyword</label>
+                    <input type="text" id="searchText"
+                        placeholder="Enter item name">
+                </div>
+
+                <div class="form-group">
+                    <label for="searchCategory">Category</label>
+                    <select id="searchCategory">
+                        <option value="">All Categories</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Books">Books</option>
+                        <option value="Clothing">Clothing</option>
+                        <option value="Accessories">Accessories</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="searchType">Listing Type</label>
+                    <select id="searchType">
+                        <option value="lost">Lost Items</option>
+                        <option value="found">Found Items</option>
+                    </select>
+                </div>
+
+                <button type="submit">Search Items</button>
+
+            </form>
+
+        </section>
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="welcome-label">CAMPUS RECORDS</p>
+                    <h2>Recently Reported Items</h2>
+                    <p class="section-description">
+                        View the latest lost and found reports.
+                    </p>
+                </div>
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <p>Total Reports</p>
+                    <h3 id="totalItems">0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <p>Lost Items</p>
+                    <h3 id="lostItems">0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <p>Found Items</p>
+                    <h3 id="foundItems">0</h3>
+                </div>
+
+            </div>
+
+            <div id="homeMessage" class="message"></div>
+
+            <div id="recentItems" class="item-list">
+                Loading items...
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Campus Lost and Found Portal | Sai University</p>
+    </footer>
+
+</body>
+
+</html>
